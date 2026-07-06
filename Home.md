@@ -1,5 +1,3 @@
-# DiGi.GIS.Emgu.CV Wiki
-
 Computer vision and image processing operations tailored for geospatial datasets, terrain models, and aerial orthophoto analysis.
 
 * **Target Framework:** `netstandard2.0`
