@@ -2,6 +2,8 @@
 
 Computer vision and image processing operations tailored for geospatial datasets, terrain models, and aerial orthophoto analysis.
 
+* **Target Framework:** `netstandard2.0`
+
 ### 🔗 Dependencies
 *   [DiGi.Core](https://github.com/ZiolkowskiJakub/DiGi.Core/wiki)
 *   [DiGi.Emgu.CV](https://github.com/ZiolkowskiJakub/DiGi.Emgu.CV/wiki)
